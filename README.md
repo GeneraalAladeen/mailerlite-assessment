@@ -44,8 +44,8 @@ A Laravel-based technical assessment. It features an asynchronous order sync pip
 ### 1. Clone the repository
 
 ```bash
-git clone git@github.com:GeneraalAladeen/mailerlite-test-laravel.git
-cd mailerlite-test-laravel
+git clone git@github.com:GeneraalAladeen/mailerlite-assessment.git
+cd mailerlite-assessment
 ```
 
 ### 2. Configure environment
